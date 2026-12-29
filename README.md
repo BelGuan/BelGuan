@@ -2,7 +2,12 @@
 
 I study IT and computer science at McGill. I like building AI and accessibility tools that people can use without having to learn them first.
 
-**Open source:** I got a fix merged into [NVDA](https://github.com/nvaccess/nvda/pull/21319), the free screen reader for Windows. It now reads the ☭ symbol aloud instead of skipping it.
+## Open source: NVDA
+
+[NVDA](https://github.com/nvaccess/nvda) is a free screen reader that lets blind and low-vision people use Windows by listening to it. It has [more than 250,000 users](https://www.nvaccess.org/) and is available in over 50 languages. I fix bugs in it, in Python.
+
+- **In review: [add-on updates that match your settings](https://github.com/nvaccess/nvda/pull/21355).** NVDA's update window listed beta versions people hadn't chosen, then skipped them when they pressed "Update all". My fix makes the list match what actually gets installed, with 11 unit tests.
+- **Merged: [a symbol NVDA skipped](https://github.com/nvaccess/nvda/pull/21319).** NVDA said nothing when it reached ☭ in a text. Now it reads it aloud, so listeners don't miss it.
 
 ## Things I've worked on
 
