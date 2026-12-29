@@ -1,0 +1,14 @@
+# Hi, I'm Belinda
+
+I study IT and computer science at McGill. I like building AI and accessibility tools that people can use without having to learn them first.
+
+**Open source:** I got a fix merged into [NVDA](https://github.com/nvaccess/nvda/pull/21319), the free screen reader for Windows. It now reads the ☭ symbol aloud instead of skipping it.
+
+## Things I've worked on
+
+- **[MinimEyes](https://github.com/BelGuan/MinimEyes)**: an AI that speaks first, for patients who can only move their eyes. It works with an ordinary webcam. Built with a team at McGill CodeJam 16. [Watch the demo](https://www.youtube.com/watch?v=xO-heRdDVAc)
+- **[Events Associate](https://github.com/BelGuan/events-associate-takehome)**: a Claude Code plugin that handles event-planning requests in plain English, and asks before it sends anything.
+- **[Commission Board](https://github.com/BelGuan/commission-board)**: a marketplace for commissioning custom art, with a React frontend and a FastAPI backend.
+- **[Chore Chart](https://github.com/BelGuan/chore-chart)**: a chore schedule for a shared home, with photo proof, points and rewards.
+
+Mostly Python, JavaScript, React and FastAPI.
